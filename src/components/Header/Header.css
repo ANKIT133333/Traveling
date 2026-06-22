@@ -1,0 +1,30 @@
+.sticky_header{
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgb(242, 242, 239);
+  z-index: 999;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.secondary__btn {
+  background-color: #ff6b6b !important;   /* soft red */
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.secondary__btn:hover {
+  background-color: #e63946 !important;  /* darker on hover */
+  transform: scale(1.05);
+}
+
+.secondary__btn:active {
+  transform: scale(0.98);
+}

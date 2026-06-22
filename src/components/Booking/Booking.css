@@ -1,0 +1,58 @@
+.booking {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  position: sticky;
+  top: 80px;
+}
+
+.booking_top {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.booking_top h3 {
+  font-size: 1.8rem;
+}
+
+.booking_top span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.booking_form h5 {
+  margin-bottom: 15px;
+}
+
+.booking_form input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.booking_info-form {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.booking_bottom {
+  margin-top: 20px;
+}
+
+.total {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+.primary_btn {
+  background: #ff7a18;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  border-radius: 5px;
+  color: var(--heading-color);
+}

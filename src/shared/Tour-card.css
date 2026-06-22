@@ -1,0 +1,33 @@
+.tour_img {
+  position: relative;
+  width: 100%;
+}
+
+.tour_img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px 5px 0 0;
+}
+
+.card {
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 18px 50px -10px;
+}
+
+.tour_img span {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: orange;
+  color: #fff;
+  padding: 0.3rem 0.5rem;
+  border-radius: 3px 0 0 0;
+}
+
+.tour_title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 0.5rem 0;
+}
