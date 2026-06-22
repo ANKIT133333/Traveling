@@ -1,0 +1,61 @@
+/* Main wrapper */
+.thank_you {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Icon style */
+.thank_you span i {
+  font-size: 4rem;
+  color: #28a745; /* green success color */
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+/* Heading */
+.thank_you h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Sub heading */
+.thank_you h4 {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* Button styling */
+.primary_btn {
+  background: #ff7a18;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.primary_btn a {
+  text-decoration: none;
+  color: #f53d3d;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.primary_btn:hover {
+  background: #e66a10;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .thank_you h2 {
+    font-size: 1.6rem;
+  }
+
+  .thank_you h4 {
+    font-size: 1rem;
+  }
+
+  .primary_btn {
+    width: 100% !important;
+  }
+}

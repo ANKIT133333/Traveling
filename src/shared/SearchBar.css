@@ -1,0 +1,97 @@
+/* Search Bar Container */
+
+.search_bar {
+  padding: 20px 30px;
+  border-radius: 50px;
+  background: #ffffff;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+}
+
+/* Form Group */
+
+.form_group {
+  flex: 1;
+  align-items: center;
+}
+
+/* Icon */
+
+.form_group span {
+  font-size: 22px;
+  color: #ff7a18;
+}
+
+/* Label */
+
+.form_group h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Input */
+
+.form_group input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #555;
+  width: 100%;
+}
+
+.search_icon i{
+  font-size: 1.6rem;
+  padding: 0.5rem;
+  background: var(--secondary-color);
+  color: white;
+  border-radius: 10px 5px 10px 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Placeholder */
+
+.form_group input::placeholder {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Border between sections */
+
+.form_group-fast {
+  border-right: 1px solid #ddd;
+  padding-right: 20px;
+}
+
+.form_group-last {
+  padding-left: 10px;
+}
+
+/* Hover Effect */
+
+.search_bar:hover {
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+/* Responsive */
+
+@media only screen and (max-width: 768px) {
+  .search_bar {
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .form_group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form_group-fast {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+  }
+}
